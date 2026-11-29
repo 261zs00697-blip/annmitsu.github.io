@@ -1,0 +1,125 @@
+
+/* ページ全体 */
+body {
+    margin: 0;
+    padding: 0;
+    background: #050b1a;
+    color: white;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+/* ヘッダー */
+header {
+    padding: 40px 20px;
+}
+
+header h1 {
+    color: #55cfff;
+    letter-spacing: 8px;
+    text-shadow: 0 0 15px #008cff;
+}
+
+.subtitle {
+    color: #9dbce8;
+    letter-spacing: 3px;
+}
+
+/* プロフィールカード */
+.profile-card {
+    width: 80%;
+    max-width: 450px;
+    margin: 20px auto;
+    padding: 30px;
+    box-sizing: border-box;
+    background: #0c1830;
+    border: 1px solid #168dff;
+    border-radius: 15px;
+
+    box-shadow:
+        0 0 10px #007bff,
+        0 0 25px rgba(0, 123, 255, 0.3);
+}
+
+/* プロフィールアイコン */
+.circle {
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 20px;
+    border: 2px solid #55cfff;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #55cfff;
+    box-shadow: 0 0 20px #008cff;
+}
+
+/* 名前 */
+.profile-card h2 {
+    color: #55cfff;
+    text-shadow: 0 0 10px #008cff;
+    letter-spacing: 4px;
+}
+
+.catchcopy {
+    color: #9dbce8;
+}
+
+/* 区切り線 */
+.line {
+    height: 1px;
+    background: #168dff;
+    margin: 25px 0;
+    box-shadow: 0 0 10px #008cff;
+}
+
+/* 見出し */
+.profile-card h3 {
+    color: #55cfff;
+    margin-top: 25px;
+}
+
+/* 好きなもの */
+ul {
+    list-style: none;
+    padding: 0;
+    line-height: 2.5;
+}
+
+/* ボタン */
+button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: transparent;
+    color: #55cfff;
+    border: 1px solid #55cfff;
+    border-radius: 30px;
+    cursor: pointer;
+    letter-spacing: 3px;
+
+    box-shadow: 0 0 10px #008cff;
+    transition: 0.3s;
+}
+
+/* ボタンにマウスを乗せたとき */
+button:hover {
+    background: #008cff;
+    color: white;
+    box-shadow: 0 0 25px #008cff;
+}
+
+/* メッセージ */
+#message {
+    color: #55cfff;
+    margin-top: 20px;
+}
+
+/* フッター */
+footer {
+    padding: 20px;
+    color: #7895bd;
+    font-size: 12px;
+}
